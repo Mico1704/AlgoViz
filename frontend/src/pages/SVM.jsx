@@ -439,7 +439,7 @@ function SVM(){
         setShowSampleDataModal(false);
         
         // Call the backend API
-        axios.post(`${process.env.REACT_APP_API_URL || 'http://localhost:5000/api'}/svm/sample_data`, {
+        axios.post(`${process.env.REACT_APP_API_URL || 'http://localhost:5001/api'}/svm/sample_data`, {
             dataset_type: sampleDataType,
             count: sampleCount,
             n_clusters: sampleClusters,
@@ -1042,7 +1042,7 @@ function SVM(){
                         <line x1="12" y1="16" x2="12.01" y2="16"></line>
                     </svg>
                     <span>
-                        Backend service is not responding. Please make sure the Flask server is running on port 5000.
+                        Backend service is not responding. Please make sure the Flask server is running on port 5001.
                     </span>
                 </div>
             )}

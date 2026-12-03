@@ -43,7 +43,7 @@ function KMeans() {
     'rgba(124, 58, 237, 0.7)'   // Indigo
   ]), []);
   
-  const rawApiUrl = (process.env.REACT_APP_API_URL || 'http://127.0.0.1:5000/api').replace(/\/$/, '');
+  const rawApiUrl = (process.env.REACT_APP_API_URL || 'http://127.0.0.1:5001/api').replace(/\/$/, '');
   const apiUrl = rawApiUrl.endsWith('/api') ? rawApiUrl : `${rawApiUrl}/api`;
 
   // Check backend health on component mount
@@ -470,7 +470,7 @@ function KMeans() {
             <line x1="12" y1="16" x2="12.01" y2="16"></line>
           </svg>
           <span>
-            Backend service is not responding. Please make sure the Flask server is running on port 5000.
+            Backend service is not responding. Please make sure the Flask server is running on port 5001.
           </span>
         </div>
       )}

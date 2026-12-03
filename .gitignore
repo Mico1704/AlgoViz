@@ -44,3 +44,10 @@ ENV/
 *.swo
 .DS_Store
 
+
+# Backend environment files
+/backend/.env
+/backend/.env.*
+
+# Frontend environment files
+/frontend/.env*

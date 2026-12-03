@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import axios from 'axios';
 import './ModelPage.css';
-const rawApiUrl = (process.env.REACT_APP_API_URL || 'http://127.0.0.1:5000/api').replace(/\/$/, '');
+const rawApiUrl = (process.env.REACT_APP_API_URL || 'http://127.0.0.1:5001/api').replace(/\/$/, '');
 const apiUrl= rawApiUrl.endsWith('/api') ? rawApiUrl : `${rawApiUrl}/api`;
 function DBScan() {
     const navigate = useNavigate();
@@ -775,7 +775,7 @@ function DBScan() {
                         <line x1="12" y1="16" x2="12.01" y2="16"></line>
                     </svg>
                     <span>
-                        Backend service is not responding. Please make sure the Flask server is running on port 5000.
+                        Backend service is not responding. Please make sure the Flask server is running on port 5001.
                     </span>
                 </div>
             )}
